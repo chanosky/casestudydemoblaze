@@ -38,8 +38,8 @@ demoblaze-automation/
 
 Bash
 ```
-git clone [https://github.com/chanosky/demoblaze-automation.git](https://github.com/chanosky/demoblaze-automation.git)
-cd demoblaze-automation
+git clone [https://github.com/chanosky/casestudydemoblaze.git](https://github.com/chanosky/casestudydemoblaze.git)
+cd casestudydemoblaze
 ```
 
 **Install dependencies:**
